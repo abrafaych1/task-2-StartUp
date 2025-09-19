@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <style>
+        .navbar{
+            display: flex;
+          
+            margin-right: 80px;
+            margin-left: 50px;
+            background-color: white;
+            
+             justify-content: space-between;
+            
+        }
+        .navbar ul{
+            display: flex;
+            gap: 40px;
+        }
+        .navbar ul a{
+           color: black;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+
+        }
+        .navbar ul a:hover {
+            color: rgb(255, 136, 0);
+        
+            transition: color 0.1s;
+        }
+        .nav-1{
+            display: flex;
+            gap: 40px;
+            padding-top: 5px;
+        }
+        .navbar img{
+            height: 30px;
+            width: 120px;
+            padding-top: 17px;
+        }
+        .nav-1 button{
+            width: 100px;
+            height: 45px;
+            color: white;
+            background-color: rgb(255, 136, 0);
+            font-size: 17px;
+            border: none;
+            font-weight: bolder;
+            border-radius: 5px;
+            margin-top: 5px;
+
+        }
+        .nav-1 button:hover{
+            background-color: black;
+            
+            color: white;
+            transition: 0.7s;
+        }
+        .explore{
+            padding-top: 100px;
+            margin-top: 25px;
+          
+           
+            padding-right: 100px;
+            background-color: rgb(252, 217, 172);
+            padding-left: 100px;
+            padding-bottom: 60px;
+            
+
+        }
+        .explore span{
+            font-size: 13px;
+            color: rgb(255, 136, 0);
+            word-spacing: 0.1cm;
+            font-weight: 700;
+        }
+        .explore h1{
+            font-size: 60px;
+            font-weight: 700;
+        }
+        .explore p{
+            font-size: 20px;
+        }
+        .explore button{
+            height: 60px;
+            width: 170px;
+            font-size: 19px;
+            margin-top: 10px;
+            color: white;
+            background-color: orange;
+            border: none;
+            font-weight: 700;
+            border-radius: 5px;
+        }
+        .first{
+            display: flex;
+        }
+        .animate__jello img{
+            height: 550px;
+            width: 650px;
+            margin-top: 23px;
+            
+            position: absolute;
+            top: 70px;
+        }
+        .explore button:hover{
+            background-color: black;
+            color: white;
+            transition: 0.7s;
+        }
+        .Service{
+           margin-top: 50px;
+            display: flex;
+            justify-content: space-between;
+            margin-left: 50px;
+            margin-right: 50px;
+
+        }
+        .Service h1{
+            font-size: 50px;
+            font-weight: 700;
+        }
+        .Service p{
+            color: grey;
+            padding: 30px;
+        }
+        .option-1{
+            border: none;
+            width: 300px;
+            height: 200px;
+            padding: 50px 30px 50px 50px;
+            margin-top: 70px;
+            margin-left: 70px;
+         
+        }
+        
+        
+        .option-1 button{
+            border: none;
+            border-bottom: 1px solid black;
+            padding-bottom: 10px;
+            background: transparent;
+            font-size: 17px;
+        }
+        .option-1 button:hover{
+            color: darkorange;
+            font-size: 18px;
+            border-bottom: 1px solid darkorange;
+            transition: 0.5s;
+
+        }
+
+        .option-1 h3{
+            font-size: 25px;
+        }
+        .option-1 p{
+            color: grey;
+            font-size: 18px;
+
+        }
+        .options{
+            display: flex;
+        }
+        .idea{
+            display: flex;
+            gap: 80px;
+              margin-top: 200px;
+              align-items: center;
+        }
+        .idea-img img{
+            width: 700px;
+            height: 700px;
+            margin-left: 40px;
+          
+        }
+        .ideas h1{
+            font-size: 50px;
+          font-weight: lighter;
+             font-style: inherit;
+        }
+        .ideas p{
+            font-size: 17px;
+            color: grey;
+        }
+        .ideas h2{
+            font-size: 45px;
+            font-weight: lighter;
+            font-style: inherit;
+            margin-top: 50px;
+        }
+        .box-head{
+            text-align: center;
+            background-color: darkorange;
+            color: white;
+            height: 550px;
+            padding-top: 60px;
+            position: relative;
+            bottom: 50px;
+        }
+        .box-head h1{
+            font-size: 50px;
+            font-weight: 900;
+
+        }
+        .box-head p{
+            font-size: 20px;
+        }
+        .box-1{
+            border: none;
+            height: 600px;
+            width: 370px;
+            margin-left: 60px;
+           position: relative;
+           bottom: 370px;
+            background-color: white;
+        }
+        .box-1 h4{
+            color: darkorange;
+            font-size: 40px;
+            text-align: center;
+        }
+        .box-1 p{
+            font-size: 18px;
+            font-weight: lighter;
+            text-align: center;
+            box-sizing: border-box;
+            padding-left: 50px;
+            padding-right: 50px;
+            padding-bottom: 30px;
+        }
+        .box-1 ul li{
+           font-size: 18px;
+            line-height: 50px;
+            list-style-type: none;
+            text-align: center;
+            padding-right: 40px;
+            color: darkslateblue;
+
+        }
+        .box-1 button{
+           height: 60px;
+           width: 250px;
+           font-size: 20px;
+           border-radius: 10px;
+           border: none;
+           color: white;
+           background-color: darkorange;
+           margin-left: 60px;
+           margin-top: 20px;
+        }
+        .box-1 hr{
+            color: grey;
+           
+        }
+        .box-1 span{
+            margin-left: 135px;
+            position: relative;
+            top: 30px;
+            font-size: 25px;
+        }
+        .box-1 button:hover{
+            background-color: black;
+            color: white;
+            transition: 0.8s;
+        }
+        .box{
+            display: flex;
+        }
+        .mid-1 h2{
+            font-size: 43px;
+            border: none;
+            width: 550px;
+            font-family: "Josefin Sans", sans-serif;
+        }
+        .mid-1 p{
+             border: none;
+            border-bottom: 0.4px solid grey;
+            padding-bottom: 20px;
+            font-size: 18px;
+           width: 300px;
+            
+            
+        }
+        .mid-1 p:hover{
+            color: darkorange;
+            border-bottom: 1px solid darkorange;
+        }
+        .mid-1{
+            border: none;
+            width: 700px;
+            margin-left: 100px;
+        }
+        .mid{
+            display: flex;
+            gap: 0px;
+        }
+        .mid-2 img{
+          width: 500px;
+          height: 500px;
+        }
+        .back img{
+          width: 100%;
+          margin-top: 100px;
+          height: 500px;
+        }
+        .position {
+            border: none;
+            width: 600px;
+            height: 250px;
+            padding: 50px 50px 50px 50px;
+            position: absolute;
+            top: 4000px;
+            background-color: white;
+            left: 600px;
+        }
+        .position h2{
+            font-size: 30px;
+            font-family:  "Josefin Sans", sans-serif;
+        }
+        .position p{
+            color: gray;
+            line-height: 30px;
+            font-size: 20px;
+        }
+        .position b{
+            font-size: 17px;
+        }
+        .Blog-head h1{
+            text-align: center;
+            font-size: 50px;
+            font-family: "Josefin Sans", sans-serif;
+            margin-top: 100px;
+        }
+        .blog{
+            border: none;
+            width: 360px;
+            margin-top: 20px;
+            margin-left: 70px;
+        }
+        .blog h3{
+            font-size: 24px;
+            font-weight: lighter;
+        }
+        .blog p{
+            color: gray;
+            font-size: 20px;
+        }
+        .blog-2{
+            display: flex;
+        }
+        .contact{
+            background-color: black;
+            width: 100%;
+            padding-top: 20px;
+            padding-bottom: 30px;
+            margin-top: 100px;
+            display: flex;
+            gap: 100px;
+        }
+        .end p{
+            color: gray;
+            line-height: 30px;
+            font-size: 18px;
+
+        }
+        .end{
+            margin-left: 100px;
+            margin-top: 100px;
+        }
+        .bottom b{
+            color: white;
+            font-size: 23px;
+        }
+        .bottom p{
+            color: gray;
+            line-height: 35px;
+            font-size: 18px;
+        }
+         .bottom-2 b{
+            color: white;
+             font-size: 23px;
+        }
+        .bottom-2 p{
+            color: gray;
+            line-height: 35px;
+            font-size: 18px;
+        }
+        .bottom{
+            margin-top: 100px;
+        }
+         .bottom-2{
+            margin-top: 100px;
+        }
+        .last b{
+            color: white;
+            font-size: 23px;
+        }
+        .last p{
+             font-size: 18px;
+              color: gray;
+        }
+        .last span{
+            color: darkorange;
+            font-size: 23px;
+        }
+        .last{
+            margin-top: 100px;
+        }
+
+
+       
+
+
+
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <img src="https://preview.colorlib.com/theme/thestartup/assets/img/logo/logo.png" alt="">
+       <div class="nav-1">  
+     <ul>
+            <a href="">Home</a>
+            <a href="#h2">About</a>
+            <a href="#h1">Service</a>
+            <a href="#h3">Blog</a>
+           <a href="#4">contact</a>
+        </ul>
+        <button>join Us</button>
+        </div>
+
+    </div>
+    <section class="first">
+   
+   
+ 
+    <div class="explore">
+        <span>WE ARE NEW BUT DOING GREAT</span>
+         <main class="animate__animated animate__fadeInUp">
+        <h1>We give the power <br> back to the user</h1>
+        <p>content marketing is nothing but offering user value <br>it is not just about traffic minion customers</p>
+        <button>Explore Us</button>
+
+
+    </div>
+       </main>
+    
+    <div class="animate__jello">
+        
+        <img src="https://preview.colorlib.com/theme/thestartup/assets/img/hero/h1_hero1.jpg" alt="">
+        
+
+    </div>
+  
+ 
+    </section>
+    <div  id="h1" class="Service">
+        <h1>Services we provide</h1>
+        <p>Content marketing is nothing but offering users value. It is <br> not just about traffic minion customers.</p>
+    </div>
+    <div class="options">
+        <div class="option-1">
+            <img src="https://preview.colorlib.com/theme/thestartup/assets/img/icon/services1.svg" alt="">
+            <h3>Web Design</h3>
+            <p>Content marketing is nothing but offering users value.</p>
+            <button>let's talk</button>
+        </div>
+        <div class="option-1">
+            <img src="https://preview.colorlib.com/theme/thestartup/assets/img/icon/services2.svg" alt="">
+            <h3>Web Design</h3>
+            <p>Content marketing is nothing but offering users value.</p>
+            <button>let's talk</button>
+        </div>
+        <div class="option-1">
+            <img src="https://preview.colorlib.com/theme/thestartup/assets/img/icon/services3.svg" alt="">
+            <h3>E-commerce</h3>
+            <p>Content marketing is nothing but offering users value.</p>
+            <button>let's talk</button>
+        </div>
+    </div>
+    <div class="idea">
+        <div class="idea-img">
+            <img src="	https://preview.colorlib.com/theme/thestartup/assets/img/gallery/about.jpg" alt="">
+        </div>
+        <div class="ideas">
+            <h1>Our <br>Philosophy</h1>
+            <p>The automated process starts as soon as your clothes go into the <br> machine. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla <br>, ut commodo diam libero vitae erat. Aenean faucibus nibh et justo <br> cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus tristique <br> posuere.</p>
+            <p>Interdum nulla, ut commodo diam libero vitae erat. Aenean faucibus <br> nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus <br> tristique posuere.</p>
+            <h2>Capcilena Hanry</h2>
+        </div>
+    </div>
+    <div id="h2" class="box-head">
+        <h1 >Affordable pricing plan</h1>
+        <p>ntent marketing is nothing but offering users value. It is not just about traffic minion <br> consectetur adipiscing elitd do eiusmod tempor incididun.</p>
+    </div>
+    <div class="box">
+        <div class="box-1">
+            <span>Basic Plan</span>
+        
+            <h4>$700</h4>
+            <p>Content marketing is nothing but offering users value.</p>
+            <hr>
+            
+            <ul>
+              <li>Increase traffic 50%</li>
+              <li>Social Media Marketing</li>
+              <li>10 Free Optimization</li>
+              <li>24/7 support</li>
+            </ul>
+            
+            <button>Get Start Now</button>
+        </div>
+        <div class="box-1">
+            <span>Basic Plan</span>
+        
+            <h4>$700</h4>
+            <p>Content marketing is nothing but offering users value.</p>
+            <hr>
+            
+            <ul>
+              <li>Increase traffic 50%</li>
+              <li>Social Media Marketing</li>
+              <li>10 Free Optimization</li>
+              <li>24/7 support</li>
+            </ul>
+            
+            <button>Get Start Now</button>
+        </div>
+        <div class="box-1">
+            <span>Basic Plan</span>
+        
+            <h4>$700</h4>
+            <p>Content marketing is nothing but offering users value.</p>
+            <hr>
+            
+            <ul>
+              <li>Increase traffic 50%</li>
+              <li>Social Media Marketing</li>
+              <li>10 Free Optimization</li>
+              <li>24/7 support</li>
+            </ul>
+            
+            <button>Get Start Now</button>
+        </div>
+    </div>
+    <div class="mid">
+        <div class="mid-1">
+        <h2>Some more features that  seal the deal and convert  the customer</h2>
+        
+            <p>+ Starts the automated process.</p>
+             <p>+ Starts the automated process.</p>
+              <p>+ Starts the automated process.</p>
+               <p>+ Starts the automated process.</p>
+        
+        </div>
+        <div class="mid-2">
+            <img src="https://preview.colorlib.com/theme/thestartup/assets/img/gallery/about2.jpg" alt="">
+            
+        </div>
+    </div>
+    <div class="back">
+        <img src="https://preview.colorlib.com/theme/thestartup/assets/img/gallery/section-bg1.jpg.webp" alt="">
+
+    </div>
+    <div class="position">
+        <h2>process start as soonas your clothes commodo diam vitae</h2>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad consequatur autem iusto est cum tenetur possimus aspernatur. 
+            Iusto ea nam, deleniti tenetur quas omnis itaque dolore, impedit repellendus dignissimos a?
+        </p>
+        <b>-Robert Brown</b>
+
+    </div>
+    <div id="h3" class="Blog-head">
+        <h1>Our latest blog</h1>
+    </div>
+    <div class="blog-2">
+    <div class="blog">
+        <img src="https://preview.colorlib.com/theme/thestartup/assets/img/gallery/blog2.jpg" alt="">
+        <h3>Start the automated process</h3>
+        <p>Start the automated process as soon as your clothes go into the machine</p>
+    </div>
+     <div class="blog">
+        <img src="https://preview.colorlib.com/theme/thestartup/assets/img/gallery/blog1.jpg" alt="">
+        <h3>Start the automated process</h3>
+        <p>Start the automated process as soon as your clothes go into the machine</p>
+    </div>
+     <div class="blog">
+        <img src="https://preview.colorlib.com/theme/thestartup/assets/img/gallery/blog3.jpg" alt="">
+        <h3>Start the automated process</h3>
+        <p>Start the automated process as soon as your clothes go into the machine</p>
+    </div>
+    </div>
+    
+    <section  class="contact">
+        <div class="end">
+        <img src="https://preview.colorlib.com/theme/thestartup/assets/img/logo/logo2_footer.png" alt="">
+        <p>Land behold it created good saw after she'd Our set <br> living. Signs midst dominion creepeth morning <br> laboris nisi ufsit aliquip.</p>
+        </div>
+        <div class="bottom">
+            <b>Navigation</b>
+            <p>
+                Home <br>
+About <br>
+Services <br>
+Blog <br>
+Contact <br>
+            </p>
+        </div>
+        <div class="bottom-2">
+            <b>Service</b>
+            <p>
+                Blackforest <br>Bodhubon <br>
+Rongdhonu <br>
+Meghrong <br>
+            </p>
+        </div>
+        <div class="last">
+            <b>Contact us</b>
+            <p>76/A, Green Lane, Dhanmondi, NYC</p>
+            <span>+10 (78) 738-9083</span>
+        </div>
+    </section>
+
+</body>
+</html>
